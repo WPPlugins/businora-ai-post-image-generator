@@ -1,0 +1,1562 @@
+# Copyright (C) 2026 Businora
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Businora - AI Post Image Generator 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-05T06:30:58Z\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: businora-ai-post-image-generator\n"
+
+#: admin/views/dashboard.php:219
+msgid "(Optional)"
+msgstr ""
+
+#: includes/Admin/class-history.php:150
+msgid "(Unknown)"
+msgstr ""
+
+#: admin/views/account.php:418
+#: admin/views/account.php:469
+msgid "/ month"
+msgstr ""
+
+#. translators: %d: Number of images
+#: admin/views/brand-kit.php:316
+msgid "%d Image"
+msgid_plural "%d Images"
+msgstr[0] ""
+msgstr[1] ""
+
+#: admin/views/account.php:300
+msgid "← Back"
+msgstr ""
+
+#: admin/views/brand-kit.php:309
+msgid "0 Images (Featured Image Only)"
+msgstr ""
+
+#: admin/views/account.php:478
+msgid "100% plug & play"
+msgstr ""
+
+#: admin/views/account.php:474
+msgid "200 Managed Generations / month"
+msgstr ""
+
+#: admin/views/account.php:423
+msgid "3 Free Trial Images"
+msgstr ""
+
+#: includes/AJAX/class-ajax-account.php:279
+msgid "A valid email address is required."
+msgstr ""
+
+#: includes/AJAX/class-ajax-settings.php:118
+#: includes/AJAX/class-ajax-settings.php:190
+msgid "A valid provider selection is required."
+msgstr ""
+
+#: admin/views/brand-kit.php:59
+msgid "Abstract"
+msgstr ""
+
+#: admin/views/settings.php:118
+msgid "Access"
+msgstr ""
+
+#: admin/views/account.php:100
+#: admin/views/brand-kit.php:118
+#: admin/views/dashboard.php:103
+#: admin/views/history.php:32
+#: admin/views/settings.php:80
+#: admin/views/support.php:88
+#: includes/Admin/class-admin.php:104
+msgid "Account & Billing"
+msgstr ""
+
+#: includes/Admin/class-admin.php:103
+msgid "Account & Billing — Businora"
+msgstr ""
+
+#: admin/views/dashboard.php:178
+msgid "Account Activation Required"
+msgstr ""
+
+#: admin/views/account.php:322
+msgid "Account Profile"
+msgstr ""
+
+#: includes/AJAX/class-ajax-account.php:180
+msgid "Account registered and connected successfully."
+msgstr ""
+
+#: admin/views/history.php:99
+msgid "Actions"
+msgstr ""
+
+#: admin/views/settings.php:184
+msgid "Activate license"
+msgstr ""
+
+#: admin/views/settings.php:187
+msgid "Activate License"
+msgstr ""
+
+#: admin/views/account.php:543
+#: admin/views/account.php:64
+#: admin/views/brand-kit.php:23
+#: admin/views/dashboard.php:23
+#: admin/views/settings.php:50
+#: admin/views/support.php:27
+msgid "Active"
+msgstr ""
+
+#: includes/Admin/class-admin.php:420
+#: includes/Admin/class-admin.php:434
+msgid "Add API Key"
+msgstr ""
+
+#: admin/views/dashboard.php:218
+msgid "Additional Instructions"
+msgstr ""
+
+#: includes/Admin/class-history.php:167
+msgid "ago"
+msgstr ""
+
+#: admin/views/dashboard.php:272
+msgid "AI Processing..."
+msgstr ""
+
+#: admin/views/settings.php:216
+msgid "AI Provider"
+msgstr ""
+
+#: admin/views/settings.php:201
+msgid "AI Provider & API Key"
+msgstr ""
+
+#: includes/AJAX/class-ajax-account.php:148
+msgid "All fields (including the verification code) are required."
+msgstr ""
+
+#: admin/views/history.php:75
+msgid "All Statuses"
+msgstr ""
+
+#: admin/views/history.php:67
+msgid "All Types"
+msgstr ""
+
+#: includes/Admin/class-admin.php:273
+msgid "An error occurred. Please try again."
+msgstr ""
+
+#: includes/AJAX/class-ajax-generator.php:276
+msgid "An unexpected error occurred during generation. Please try again or contact support."
+msgstr ""
+
+#: includes/API/class-server-client.php:228
+msgid "An unknown server error occurred."
+msgstr ""
+
+#: admin/views/dashboard.php:204
+msgid "Analyze Content"
+msgstr ""
+
+#: admin/views/settings.php:263
+msgid "API Key"
+msgstr ""
+
+#: includes/AJAX/class-ajax-settings.php:152
+msgid "API Key and provider settings saved successfully."
+msgstr ""
+
+#: includes/AJAX/class-ajax-settings.php:309
+msgid "API key is valid."
+msgstr ""
+
+#: includes/Admin/class-admin.php:274
+msgid "Are you sure?"
+msgstr ""
+
+#: admin/views/brand-kit.php:258
+msgid "Aspect Ratios & Output Formats"
+msgstr ""
+
+#: includes/API/class-auth-manager.php:145
+msgid "Authentication failed."
+msgstr ""
+
+#: admin/views/dashboard.php:231
+msgid "Back"
+msgstr ""
+
+#: admin/views/dashboard.php:250
+msgid "Back to Concepts"
+msgstr ""
+
+#: admin/views/account.php:304
+msgid "Back to Login"
+msgstr ""
+
+#: admin/views/account.php:525
+msgid "Billing Cycle"
+msgstr ""
+
+#: admin/views/account.php:521
+msgid "Billing Logs"
+msgstr ""
+
+#: admin/views/dashboard.php:164
+msgid "Blog Image Generator"
+msgstr ""
+
+#: admin/views/brand-kit.php:66
+msgid "Both images — AI renders title text inside image"
+msgstr ""
+
+#: admin/views/brand-kit.php:67
+msgid "Both images — Clean background only (no text)"
+msgstr ""
+
+#: admin/views/brand-kit.php:131
+msgid "Brand Aesthetics & Colors"
+msgstr ""
+
+#: admin/views/account.php:98
+#: admin/views/brand-kit.php:116
+#: admin/views/dashboard.php:97
+#: admin/views/history.php:30
+#: admin/views/settings.php:78
+#: admin/views/support.php:164
+#: admin/views/support.php:86
+#: includes/Admin/class-admin.php:84
+msgid "Brand Kit"
+msgstr ""
+
+#: includes/Admin/class-admin.php:83
+msgid "Brand Kit — Businora"
+msgstr ""
+
+#: includes/Admin/class-brand-kit.php:155
+msgid "Brand Kit settings saved successfully."
+msgstr ""
+
+#: admin/views/brand-kit.php:137
+msgid "Brand Style Preset"
+msgstr ""
+
+#: admin/views/account.php:84
+#: admin/views/brand-kit.php:102
+#: admin/views/dashboard.php:78
+#: admin/views/history.php:22
+#: admin/views/settings.php:70
+#: admin/views/support.php:72
+#: includes/Admin/class-admin.php:45
+#: includes/Admin/class-admin.php:46
+msgid "Businora"
+msgstr ""
+
+#: includes/Admin/class-privacy-policy.php:32
+msgid "Businora - AI Post Image Generator"
+msgstr ""
+
+#. translators: 1: Current PHP version, 2: Required PHP version
+#: businora-ai-post-image-generator.php:30
+msgid "Businora - AI Post Image Generator requires PHP %2$s or higher. Your server is running PHP %1$s. Please upgrade PHP or contact your host."
+msgstr ""
+
+#. translators: 1: Current WordPress version, 2: Required WordPress version
+#: businora-ai-post-image-generator.php:45
+msgid "Businora - AI Post Image Generator requires WordPress %2$s or higher. Your site is running WordPress %1$s. Please update WordPress."
+msgstr ""
+
+#: admin/views/account.php:531
+msgid "Businora Server"
+msgstr ""
+
+#: includes/Admin/class-privacy-policy.php:27
+msgid "Businora stores plugin settings, the selected provider and model, encrypted provider API keys, and generation-history records on this WordPress site. Generation history can include post IDs, image settings, generated Media Library attachment IDs, generation status, and error details."
+msgstr ""
+
+#: admin/views/support.php:146
+msgid "Can I generate featured images without inline images?"
+msgstr ""
+
+#: admin/views/history.php:143
+#: includes/Admin/class-admin.php:275
+msgid "Cancel"
+msgstr ""
+
+#: admin/views/account.php:224
+msgid "Change Details"
+msgstr ""
+
+#: admin/views/account.php:266
+msgid "Check your inbox (and spam folder) for the 6-digit code."
+msgstr ""
+
+#: admin/views/brand-kit.php:291
+msgid "Choose the image shape best suited to in-content visuals."
+msgstr ""
+
+#: admin/views/brand-kit.php:275
+msgid "Choose the image shape best suited to your content."
+msgstr ""
+
+#: admin/views/account.php:407
+msgid "Choose Your Plan"
+msgstr ""
+
+#: admin/views/brand-kit.php:60
+msgid "Cinematic"
+msgstr ""
+
+#: admin/views/history.php:89
+msgid "Clear"
+msgstr ""
+
+#: admin/views/brand-kit.php:83
+msgid "Close-up"
+msgstr ""
+
+#: admin/views/brand-kit.php:182
+msgid "Color Tone / Mood"
+msgstr ""
+
+#: admin/views/account.php:443
+msgid "Community Support"
+msgstr ""
+
+#: admin/views/dashboard.php:251
+msgid "Complete & Import to Media Library"
+msgstr ""
+
+#: admin/views/brand-kit.php:237
+msgid "Configure how the AI generates visual elements and typography for your blog posts."
+msgstr ""
+
+#: admin/views/settings.php:137
+msgid "Connect Account"
+msgstr ""
+
+#: admin/views/account.php:112
+msgid "Connect your account to access pricing plans, generate images, and track usage logs."
+msgstr ""
+
+#: admin/views/account.php:339
+msgid "Connected via JWT key"
+msgstr ""
+
+#: includes/Admin/class-admin.php:507
+msgid "Connection response is missing required parameters."
+msgstr ""
+
+#: admin/views/support.php:207
+msgid "Contact Support"
+msgstr ""
+
+#: admin/views/brand-kit.php:248
+msgid "Controls whether the AI renders the post title as clean typography inside the image, or generates a clean background only. When text is enabled, the AI automatically decides the best left/right composition for the layout."
+msgstr ""
+
+#: admin/views/brand-kit.php:75
+msgid "Cool & Tech"
+msgstr ""
+
+#: includes/Admin/class-admin.php:239
+msgid "Copied!"
+msgstr ""
+
+#: admin/views/support.php:247
+msgid "Copy to Clipboard"
+msgstr ""
+
+#: includes/API/class-auth-manager.php:128
+msgid "Could not reach the Businora Server server."
+msgstr ""
+
+#: includes/API/class-server-client.php:193
+msgid "Could not reach the Businora Server server. Please check your server URL and internet connection."
+msgstr ""
+
+#: includes/AJAX/class-ajax-generator.php:366
+msgid "Could not start generation job."
+msgstr ""
+
+#: admin/views/account.php:200
+msgid "Create Account"
+msgstr ""
+
+#: admin/views/support.php:126
+msgid "Create and manage an API key in"
+msgstr ""
+
+#: admin/views/support.php:123
+msgid "Create and manage an API key in the"
+msgstr ""
+
+#: admin/views/account.php:450
+#: admin/views/account.php:501
+msgid "Current Plan"
+msgstr ""
+
+#: admin/views/brand-kit.php:78
+msgid "Dark & Moody"
+msgstr ""
+
+#: admin/views/account.php:96
+#: admin/views/brand-kit.php:114
+#: admin/views/dashboard.php:91
+#: admin/views/history.php:28
+#: admin/views/settings.php:76
+#: admin/views/support.php:84
+#: includes/Admin/class-admin.php:63
+msgid "Dashboard"
+msgstr ""
+
+#: includes/Admin/class-admin.php:62
+msgid "Dashboard — Businora"
+msgstr ""
+
+#: includes/AJAX/class-ajax-account.php:509
+msgid "Dashboard synchronized successfully."
+msgstr ""
+
+#: admin/views/history.php:82
+msgid "Date from"
+msgstr ""
+
+#: admin/views/history.php:84
+msgid "Date to"
+msgstr ""
+
+#: admin/views/brand-kit.php:73
+msgid "Default (Balanced)"
+msgstr ""
+
+#: admin/views/brand-kit.php:82
+msgid "Default Composition"
+msgstr ""
+
+#: admin/views/brand-kit.php:324
+msgid "Default number of inline context-aware images to generate per content upload or post."
+msgstr ""
+
+#: admin/views/history.php:140
+msgid "Delete History Record"
+msgstr ""
+
+#: admin/views/account.php:524
+msgid "Description"
+msgstr ""
+
+#: includes/Admin/class-admin.php:272
+msgid "Done!"
+msgstr ""
+
+#: admin/views/account.php:454
+msgid "Downgrade to Free"
+msgstr ""
+
+#: includes/AJAX/class-ajax-account.php:683
+msgid "Downgraded to the Free Plan successfully. You can generate unlimited images with your own API key."
+msgstr ""
+
+#: admin/views/dashboard.php:225
+msgid "e.g. Use warm tones, flat illustration style, avoid people."
+msgstr ""
+
+#: admin/views/brand-kit.php:211
+msgid "e.g., Corporate professionals, families, software engineers..."
+msgstr ""
+
+#: admin/views/brand-kit.php:219
+msgid "e.g., Use bright clean lighting, corporate flat graphics style, no people, pastel color scheme..."
+msgstr ""
+
+#: admin/views/account.php:332
+msgid "Email"
+msgstr ""
+
+#: admin/views/account.php:124
+#: admin/views/account.php:173
+#: admin/views/account.php:236
+msgid "Email Address"
+msgstr ""
+
+#: includes/AJAX/class-ajax-account.php:84
+msgid "Email address is required."
+msgstr ""
+
+#: includes/AJAX/class-ajax-account.php:214
+msgid "Email and password are required."
+msgstr ""
+
+#: includes/AJAX/class-ajax-account.php:340
+msgid "Email, verification code, and new password are all required."
+msgstr ""
+
+#: admin/views/account.php:209
+msgid "Enter Verification Code"
+msgstr ""
+
+#: admin/views/account.php:242
+msgid "Enter your account email and we will send you a 6-digit verification code."
+msgstr ""
+
+#: admin/views/settings.php:152
+msgid "Enter your license key to activate the plugin. You can find your license key in your purchase confirmation email."
+msgstr ""
+
+#: admin/views/account.php:66
+#: admin/views/brand-kit.php:25
+#: admin/views/dashboard.php:25
+#: admin/views/settings.php:52
+#: admin/views/support.php:29
+msgid "Expired"
+msgstr ""
+
+#: admin/views/settings.php:123
+msgid "Expires"
+msgstr ""
+
+#: admin/views/history.php:77
+msgid "Failed"
+msgstr ""
+
+#: includes/AJAX/class-ajax-generator.php:155
+msgid "Failed to analyze content via AI."
+msgstr ""
+
+#: includes/AJAX/class-ajax-generator.php:412
+msgid "Failed to check job status."
+msgstr ""
+
+#: includes/Admin/class-history.php:221
+msgid "Failed to delete the history record."
+msgstr ""
+
+#. translators: %s: Error message details
+#: includes/Media/class-media-handler.php:56
+msgid "Failed to download the generated image: %s"
+msgstr ""
+
+#: includes/AJAX/class-ajax-settings.php:133
+msgid "Failed to encrypt and store the API key."
+msgstr ""
+
+#: includes/AJAX/class-ajax-account.php:628
+msgid "Failed to fetch billing checkout URL."
+msgstr ""
+
+#: includes/AJAX/class-ajax-account.php:565
+msgid "Failed to fetch billing redirect URL."
+msgstr ""
+
+#: includes/AJAX/class-ajax-generator.php:255
+msgid "Failed to generate image via server."
+msgstr ""
+
+#. translators: %s: WordPress error details
+#: includes/Media/class-media-handler.php:157
+msgid "Failed to import image into Media Library: %s"
+msgstr ""
+
+#: admin/views/history.php:68
+msgid "Featured"
+msgstr ""
+
+#: admin/views/account.php:439
+#: admin/views/account.php:490
+msgid "Featured & Inline Image Generation"
+msgstr ""
+
+#: admin/views/brand-kit.php:266
+msgid "Featured Image Aspect Ratio:"
+msgstr ""
+
+#: admin/views/dashboard.php:129
+msgid "Featured Images"
+msgstr ""
+
+#: admin/views/brand-kit.php:68
+msgid "Featured with text, Inline clean background"
+msgstr ""
+
+#: admin/views/history.php:66
+msgid "Filter by image type"
+msgstr ""
+
+#: admin/views/history.php:74
+msgid "Filter by status"
+msgstr ""
+
+#: admin/views/support.php:188
+msgid "First, confirm that your API key is saved correctly, your provider account has access to the selected model, and your provider account is active. Then try again with a shorter concept."
+msgstr ""
+
+#: admin/views/brand-kit.php:86
+msgid "Flat Lay (Top Down)"
+msgstr ""
+
+#: admin/views/account.php:414
+msgid "For starters & casual bloggers."
+msgstr ""
+
+#: admin/views/account.php:154
+msgid "Forgot Password?"
+msgstr ""
+
+#: admin/views/account.php:413
+msgid "Free Plan"
+msgstr ""
+
+#: admin/views/account.php:538
+msgid "Free Plan ($0/mo)"
+msgstr ""
+
+#: includes/Admin/class-admin.php:432
+msgid "Free trial complete:"
+msgstr ""
+
+#: includes/Admin/class-admin.php:419
+msgid "Free trial images are available only on live public websites. To generate images on localhost or staging, add your own OpenAI or Google Gemini API key in Settings."
+msgstr ""
+
+#: admin/views/support.php:120
+msgid "Free users can generate unlimited images with their own provider API key. Go to Settings, choose OpenAI or Google Gemini, enter your API key, select an available image model, and save your settings. Pro includes managed image generation without adding your own API key. Your provider account controls availability and usage charges when you use your own key."
+msgstr ""
+
+#: admin/views/support.php:105
+msgid "Frequently Asked Questions"
+msgstr ""
+
+#: admin/views/account.php:431
+#: admin/views/account.php:482
+msgid "Full Access to All Settings"
+msgstr ""
+
+#: admin/views/account.php:165
+msgid "Full Name"
+msgstr ""
+
+#: admin/views/dashboard.php:156
+msgid "Generate Images"
+msgstr ""
+
+#: admin/views/dashboard.php:150
+msgid "Generate Images for WordPress Post"
+msgstr ""
+
+#: admin/views/dashboard.php:232
+msgid "Generate Previews"
+msgstr ""
+
+#: admin/views/history.php:111
+msgid "Generate your first image to see records here. Try clearing the filters if you expect entries."
+msgstr ""
+
+#: admin/views/history.php:98
+msgid "Generated"
+msgstr ""
+
+#: includes/Admin/class-admin.php:271
+msgid "Generating..."
+msgstr ""
+
+#: admin/views/history.php:43
+msgid "Generation History"
+msgstr ""
+
+#: admin/views/history.php:103
+msgid "Generation history list"
+msgstr ""
+
+#: includes/Admin/class-admin.php:446
+msgid "Generation Limit Reached:"
+msgstr ""
+
+#: admin/views/dashboard.php:183
+msgid "Go to Account & Billing"
+msgstr ""
+
+#: admin/views/support.php:126
+msgid "Google AI Studio"
+msgstr ""
+
+#: admin/views/settings.php:225
+#: admin/views/settings.php:239
+msgid "Google Gemini"
+msgstr ""
+
+#: admin/views/support.php:126
+msgid "Google Gemini:"
+msgstr ""
+
+#: admin/views/brand-kit.php:212
+msgid "Guides prompt context to generate styles relevant to your readers."
+msgstr ""
+
+#: admin/views/brand-kit.php:190
+msgid "Guides the emotional and lighting tones of generated graphics."
+msgstr ""
+
+#: admin/views/account.php:462
+msgid "Hands-Free"
+msgstr ""
+
+#: admin/views/support.php:212
+msgid "Have a question, feedback, or encountered a technical issue? Drop us an email and our support team will get back to you as soon as possible."
+msgstr ""
+
+#: admin/views/account.php:101
+#: admin/views/brand-kit.php:119
+#: admin/views/dashboard.php:106
+#: admin/views/history.php:33
+#: admin/views/settings.php:81
+#: admin/views/support.php:89
+#: includes/Admin/class-admin.php:114
+msgid "Help & Support"
+msgstr ""
+
+#: includes/Admin/class-admin.php:113
+msgid "Help & Support — Businora"
+msgstr ""
+
+#: admin/views/account.php:97
+#: admin/views/brand-kit.php:115
+#: admin/views/dashboard.php:94
+#: admin/views/history.php:29
+#: admin/views/settings.php:77
+#: admin/views/support.php:85
+#: includes/Admin/class-admin.php:74
+msgid "History"
+msgstr ""
+
+#: includes/Admin/class-admin.php:73
+msgid "History — Businora"
+msgstr ""
+
+#: includes/Admin/class-history.php:225
+msgid "History record deleted."
+msgstr ""
+
+#: admin/views/support.php:114
+msgid "How do I connect an image provider?"
+msgstr ""
+
+#: admin/views/support.php:158
+msgid "How do I customize the image style?"
+msgstr ""
+
+#: admin/views/support.php:134
+msgid "How do I generate images for a post?"
+msgstr ""
+
+#: includes/Admin/class-privacy-policy.php:29
+msgid "If a Businora account is connected, the plugin also stores account and entitlement details needed to show plan status and managed-generation usage. Refer to the Businora, OpenAI, and Google privacy policies for their processing and retention practices."
+msgstr ""
+
+#: includes/AJAX/class-ajax-account.php:304
+msgid "If this email is registered, a reset code has been sent. Please check your inbox."
+msgstr ""
+
+#: admin/views/support.php:222
+msgid "If you have a bug to report, please copy and attach the System Info report below to your email."
+msgstr ""
+
+#: admin/views/brand-kit.php:57
+msgid "Illustrated"
+msgstr ""
+
+#: admin/views/brand-kit.php:196
+msgid "Image Composition"
+msgstr ""
+
+#: includes/AJAX/class-ajax-generator.php:566
+msgid "Image generation completed successfully! Images have been saved and assigned."
+msgstr ""
+
+#: admin/views/brand-kit.php:233
+msgid "Image Generation Mode"
+msgstr ""
+
+#: admin/views/settings.php:255
+msgid "Image Generation Model"
+msgstr ""
+
+#: admin/views/brand-kit.php:240
+msgid "Image Mode:"
+msgstr ""
+
+#: admin/views/brand-kit.php:303
+msgid "Images are downloaded, transcoded locally, and imported in the chosen format."
+msgstr ""
+
+#: admin/views/account.php:376
+msgid "images generated"
+msgstr ""
+
+#: admin/views/account.php:65
+#: admin/views/brand-kit.php:24
+#: admin/views/dashboard.php:24
+#: admin/views/settings.php:51
+#: admin/views/support.php:28
+msgid "Inactive"
+msgstr ""
+
+#: admin/views/brand-kit.php:204
+msgid "Influences perspective, angle, and layouts of graphic assets."
+msgstr ""
+
+#: admin/views/history.php:69
+msgid "Inline"
+msgstr ""
+
+#: admin/views/brand-kit.php:282
+msgid "Inline Image Aspect Ratio:"
+msgstr ""
+
+#: admin/views/dashboard.php:140
+msgid "Inline Images"
+msgstr ""
+
+#: admin/views/brand-kit.php:307
+msgid "Inline Images Per Post:"
+msgstr ""
+
+#: admin/views/brand-kit.php:69
+msgid "Inline with text, Featured clean background"
+msgstr ""
+
+#: includes/AJAX/class-ajax-settings.php:317
+msgid "Invalid API key. Please check your credentials and try again."
+msgstr ""
+
+#: includes/Admin/class-admin.php:502
+msgid "Invalid connection state. Request timed out or was forged."
+msgstr ""
+
+#: includes/Admin/class-history.php:202
+msgid "Invalid history ID."
+msgstr ""
+
+#: includes/AJAX/class-ajax-generator.php:389
+msgid "Invalid Job ID."
+msgstr ""
+
+#: includes/AJAX/class-ajax-settings.php:354
+msgid "Invalid provider."
+msgstr ""
+
+#: includes/AJAX/class-ajax-generator.php:112
+#: includes/AJAX/class-ajax-generator.php:448
+msgid "Invalid WordPress post ID."
+msgstr ""
+
+#: admin/views/brand-kit.php:87
+msgid "Isometric Perspective"
+msgstr ""
+
+#: admin/views/brand-kit.php:300
+msgid "JPEG (Standard Web Compressed)"
+msgstr ""
+
+#. translators: %d: Section number
+#: includes/Generator/class-content-analyzer.php:268
+msgid "Key Concept Section %d"
+msgstr ""
+
+#: admin/views/brand-kit.php:91
+msgid "Landscape (16:9)"
+msgstr ""
+
+#: admin/views/settings.php:93
+msgid "License"
+msgstr ""
+
+#: includes/License/class-license-manager.php:91
+msgid "License activated successfully."
+msgstr ""
+
+#: includes/License/class-license-manager.php:119
+msgid "License deactivated locally. Note: server communication failed — the license slot may still be held on the server."
+msgstr ""
+
+#: includes/License/class-license-manager.php:126
+msgid "License deactivated successfully."
+msgstr ""
+
+#: admin/views/settings.php:157
+msgid "License Key"
+msgstr ""
+
+#: includes/API/class-auth-manager.php:97
+msgid "License key is not set. Please activate your license in Settings."
+msgstr ""
+
+#: admin/views/settings.php:119
+msgid "Lifetime"
+msgstr ""
+
+#: admin/views/history.php:44
+msgid "Loading…"
+msgstr ""
+
+#: includes/AJAX/class-ajax-account.php:246
+msgid "Logged in successfully."
+msgstr ""
+
+#: admin/views/account.php:116
+msgid "Login"
+msgstr ""
+
+#: admin/views/brand-kit.php:84
+msgid "Macro Detail"
+msgstr ""
+
+#: includes/Generator/class-content-analyzer.php:256
+msgid "Main Topic Overview"
+msgstr ""
+
+#: admin/views/account.php:505
+msgid "Manage Billing"
+msgstr ""
+
+#: admin/views/account.php:111
+msgid "Manage Subscription"
+msgstr ""
+
+#: admin/views/brand-kit.php:58
+msgid "Minimalist"
+msgstr ""
+
+#: admin/views/settings.php:257
+msgid "Model used for generating images with your API key."
+msgstr ""
+
+#: admin/views/account.php:536
+msgid "Monthly Pro ($18/mo)"
+msgstr ""
+
+#: admin/views/account.php:371
+msgid "Monthly Usage Counter"
+msgstr ""
+
+#: admin/views/account.php:327
+msgid "Name"
+msgstr ""
+
+#: admin/views/account.php:271
+msgid "New Password"
+msgstr ""
+
+#: admin/views/history.php:122
+msgid "Next"
+msgstr ""
+
+#: admin/views/history.php:121
+msgid "Next page"
+msgstr ""
+
+#: admin/views/account.php:478
+msgid "No API keys required"
+msgstr ""
+
+#: includes/AJAX/class-ajax-generator.php:127
+msgid "No content could be analyzed. Ensure the post or file has text."
+msgstr ""
+
+#: admin/views/history.php:110
+msgid "No history records found"
+msgstr ""
+
+#: includes/AJAX/class-ajax-generator.php:444
+msgid "No images were provided for importing."
+msgstr ""
+
+#: admin/views/account.php:423
+msgid "no key needed"
+msgstr ""
+
+#: admin/views/support.php:23
+msgid "No License Connected"
+msgstr ""
+
+#: admin/views/account.php:435
+#: admin/views/account.php:486
+msgid "One-Click Image Generation"
+msgstr ""
+
+#: includes/AJAX/class-ajax-account.php:598
+msgid "Only the Pro plan is available for checkout."
+msgstr ""
+
+#: admin/views/support.php:164
+msgid "Open the"
+msgstr ""
+
+#: admin/views/support.php:140
+msgid "Open the Dashboard, select an existing post, review the suggested image concepts, and adjust them if needed. Generate previews, select the images you want, and save them. The featured image is assigned to the post, while inline images are placed below their matching headings."
+msgstr ""
+
+#: admin/views/settings.php:225
+#: admin/views/settings.php:233
+msgid "OpenAI (ChatGPT)"
+msgstr ""
+
+#: admin/views/support.php:123
+msgid "OpenAI Developer Platform"
+msgstr ""
+
+#: admin/views/brand-kit.php:297
+msgid "Output Image File Format:"
+msgstr ""
+
+#: admin/views/account.php:132
+#: admin/views/account.php:181
+msgid "Password"
+msgstr ""
+
+#: includes/AJAX/class-ajax-account.php:369
+msgid "Password reset successfully. You can now log in with your new password."
+msgstr ""
+
+#: admin/views/settings.php:270
+msgid "Paste your API key here"
+msgstr ""
+
+#: admin/views/brand-kit.php:77
+msgid "Pastel & Soft"
+msgstr ""
+
+#: includes/AJAX/class-ajax-generator.php:105
+#: includes/AJAX/class-ajax-generator.php:181
+#: includes/AJAX/class-ajax-generator.php:293
+#: includes/AJAX/class-ajax-generator.php:383
+#: includes/AJAX/class-ajax-generator.php:429
+#: includes/AJAX/class-ajax-generator.php:51
+#: includes/AJAX/class-ajax-generator.php:635
+#: includes/Admin/class-history.php:194
+#: includes/Admin/class-history.php:56
+msgid "Permission denied."
+msgstr ""
+
+#: includes/Admin/class-admin.php:418
+msgid "Personal API key required:"
+msgstr ""
+
+#: admin/views/brand-kit.php:56
+msgid "Photorealistic"
+msgstr ""
+
+#: admin/views/settings.php:112
+msgid "Plan"
+msgstr ""
+
+#: includes/AJAX/class-ajax-settings.php:269
+msgid "Please connect your Businora account before verifying an API key."
+msgstr ""
+
+#: includes/License/class-license-manager.php:56
+msgid "Please enter a license key."
+msgstr ""
+
+#: includes/AJAX/class-ajax-settings.php:257
+msgid "Please enter an API key to verify."
+msgstr ""
+
+#: includes/AJAX/class-ajax-settings.php:243
+msgid "Please select a valid provider."
+msgstr ""
+
+#: admin/views/dashboard.php:273
+msgid "Please wait while our engine handles the magic."
+msgstr ""
+
+#: admin/views/account.php:95
+#: admin/views/brand-kit.php:113
+#: admin/views/dashboard.php:89
+#: admin/views/history.php:27
+#: admin/views/settings.php:75
+#: admin/views/support.php:83
+msgid "Plugin navigation"
+msgstr ""
+
+#: admin/views/brand-kit.php:301
+msgid "PNG (High Quality Lossless)"
+msgstr ""
+
+#: admin/views/brand-kit.php:94
+msgid "Portrait (3:4)"
+msgstr ""
+
+#: admin/views/history.php:96
+msgid "Post / Heading"
+msgstr ""
+
+#: includes/AJAX/class-ajax-generator.php:117
+msgid "Post not found."
+msgstr ""
+
+#: admin/views/account.php:494
+msgid "Premium Support"
+msgstr ""
+
+#: admin/views/history.php:118
+msgid "Previous"
+msgstr ""
+
+#: admin/views/history.php:116
+msgid "Previous page"
+msgstr ""
+
+#: admin/views/brand-kit.php:155
+msgid "Primary Brand Color"
+msgstr ""
+
+#: admin/views/account.php:464
+msgid "Pro Plan"
+msgstr ""
+
+#: admin/views/brand-kit.php:221
+msgid "Provide specific style cues for prompts. Avoid text/overlay instructions."
+msgstr ""
+
+#: admin/views/account.php:117
+msgid "Register"
+msgstr ""
+
+#: admin/views/settings.php:297
+msgid "Remove Saved Key"
+msgstr ""
+
+#: admin/views/account.php:221
+msgid "Resend Code"
+msgstr ""
+
+#: admin/views/account.php:296
+msgid "Reset Password"
+msgstr ""
+
+#: admin/views/brand-kit.php:337
+msgid "Reset to Defaults"
+msgstr ""
+
+#: admin/views/settings.php:287
+msgid "Save API key"
+msgstr ""
+
+#: admin/views/settings.php:289
+msgid "Save API Key"
+msgstr ""
+
+#: admin/views/brand-kit.php:334
+msgid "Save Brand Kit Settings"
+msgstr ""
+
+#: admin/views/settings.php:264
+msgid "Saved"
+msgstr ""
+
+#: includes/AJAX/class-ajax-settings.php:200
+msgid "Saved API key removed."
+msgstr ""
+
+#: admin/views/support.php:176
+msgid "Saved images are added to your WordPress Media Library and attached to the selected post. Check the post in the editor before publishing, and add accurate alt text in the Media Library."
+msgstr ""
+
+#: admin/views/history.php:59
+msgid "Search by post title…"
+msgstr ""
+
+#: admin/views/history.php:60
+msgid "Search history by post title"
+msgstr ""
+
+#: admin/views/dashboard.php:194
+msgid "Search posts by title..."
+msgstr ""
+
+#: admin/views/brand-kit.php:168
+msgid "Secondary Brand Color"
+msgstr ""
+
+#: includes/Security/class-nonce-manager.php:96
+msgid "Security check failed. Please refresh the page and try again."
+msgstr ""
+
+#: admin/views/settings.php:256
+msgid "Select AI model"
+msgstr ""
+
+#: admin/views/settings.php:229
+msgid "Select AI Provider"
+msgstr ""
+
+#: admin/views/dashboard.php:152
+msgid "Select an existing WordPress post. Our engine will automatically analyze the content, extract high-converting image concepts, generate previews, and insert them directly."
+msgstr ""
+
+#: admin/views/dashboard.php:188
+msgid "Select Post to Analyze:"
+msgstr ""
+
+#: admin/views/settings.php:206
+msgid "Select your AI image provider and enter your API key. Your key is stored encrypted and never transmitted in plain text."
+msgstr ""
+
+#: admin/views/account.php:292
+msgid "Send Reset Code"
+msgstr ""
+
+#: admin/views/brand-kit.php:147
+msgid "Sets the global artistic style direction of all generated blog images."
+msgstr ""
+
+#: admin/views/account.php:99
+#: admin/views/brand-kit.php:117
+#: admin/views/dashboard.php:100
+#: admin/views/history.php:31
+#: admin/views/settings.php:79
+#: admin/views/support.php:87
+#: includes/Admin/class-admin.php:94
+msgid "Settings"
+msgstr ""
+
+#: includes/Admin/class-admin.php:93
+msgid "Settings — Businora"
+msgstr ""
+
+#: admin/views/account.php:151
+msgid "Sign In"
+msgstr ""
+
+#: admin/views/account.php:346
+msgid "Sign Out"
+msgstr ""
+
+#: includes/AJAX/class-ajax-account.php:417
+msgid "Signed out successfully."
+msgstr ""
+
+#: admin/views/brand-kit.php:93
+msgid "Square (1:1)"
+msgstr ""
+
+#: admin/views/brand-kit.php:92
+msgid "Standard (4:3)"
+msgstr ""
+
+#: admin/views/account.php:526
+msgid "Status"
+msgstr ""
+
+#: admin/views/account.php:359
+msgid "Subscription & Billing"
+msgstr ""
+
+#: admin/views/history.php:76
+msgid "Success"
+msgstr ""
+
+#: includes/Admin/class-admin.php:547
+msgid "Success! Your license has been connected and activated."
+msgstr ""
+
+#: admin/views/account.php:67
+#: admin/views/dashboard.php:26
+#: admin/views/settings.php:53
+msgid "Suspended"
+msgstr ""
+
+#: admin/views/support.php:237
+msgid "System Info Report"
+msgstr ""
+
+#: admin/views/brand-kit.php:95
+msgid "Tall Story (9:16)"
+msgstr ""
+
+#: admin/views/brand-kit.php:210
+msgid "Target Audience Focus"
+msgstr ""
+
+#: includes/AJAX/class-ajax-generator.php:453
+msgid "Target post could not be resolved."
+msgstr ""
+
+#: admin/views/settings.php:250
+msgid "Text Analysis Model"
+msgstr ""
+
+#: includes/AJAX/class-ajax-settings.php:280
+msgid "The API key could not be prepared for verification. Please reconnect your account and try again."
+msgstr ""
+
+#: includes/Media/class-media-handler.php:39
+msgid "The generated image URL is invalid or cannot be downloaded safely."
+msgstr ""
+
+#: includes/Generator/class-inline-generator.php:51
+msgid "The requested post could not be found."
+msgstr ""
+
+#: includes/Generator/class-inline-generator.php:108
+msgid "The server did not return a valid image URL."
+msgstr ""
+
+#: includes/API/class-auth-manager.php:157
+msgid "The server returned an invalid token response."
+msgstr ""
+
+#: includes/API/class-auth-manager.php:139
+msgid "The server returned an unexpected response during authentication."
+msgstr ""
+
+#: includes/API/class-server-client.php:206
+msgid "The server returned an unexpected response. Please try again later."
+msgstr ""
+
+#: admin/views/dashboard.php:227
+msgid "These instructions will be considered when generating all images in this batch."
+msgstr ""
+
+#: admin/views/history.php:141
+msgid "This will permanently remove the history record. The generated image in your Media Library will not be deleted."
+msgstr ""
+
+#: admin/views/history.php:83
+msgid "to"
+msgstr ""
+
+#: admin/views/support.php:164
+msgid "to choose a style, colors, mood, composition, target audience, and visual notes. You can also choose text mode, image aspect ratios, output format, and how many inline images to create."
+msgstr ""
+
+#: admin/views/settings.php:132
+msgid "To start using Businora, please sign in or create a free account to instantly obtain and activate your license key."
+msgstr ""
+
+#: admin/views/dashboard.php:180
+msgid "To use the AI Image Generator, link your site and activate your free account. You can use your own OpenAI or Google Gemini API key for unlimited image generation."
+msgstr ""
+
+#: admin/views/settings.php:172
+msgid "Toggle license key visibility"
+msgstr ""
+
+#: admin/views/account.php:141
+#: admin/views/account.php:190
+#: admin/views/account.php:280
+msgid "Toggle password visibility"
+msgstr ""
+
+#: admin/views/account.php:337
+msgid "Token Status"
+msgstr ""
+
+#: admin/views/dashboard.php:118
+msgid "Total Generated"
+msgstr ""
+
+#: admin/views/history.php:97
+msgid "Type & Status"
+msgstr ""
+
+#: admin/views/account.php:374
+msgid "Unlimited Generations"
+msgstr ""
+
+#: admin/views/account.php:427
+msgid "Unlimited image generations"
+msgstr ""
+
+#: admin/views/account.php:510
+msgid "Upgrade to Pro"
+msgstr ""
+
+#: admin/views/settings.php:145
+msgid "Use manual license key"
+msgstr ""
+
+#: admin/views/settings.php:252
+msgid "Used for content analysis when using your own API key."
+msgstr ""
+
+#: admin/views/brand-kit.php:161
+msgid "Used for dominant color themes in the image graphics."
+msgstr ""
+
+#: admin/views/brand-kit.php:174
+msgid "Used for secondary accents and highlight details."
+msgstr ""
+
+#: admin/views/account.php:262
+msgid "Verification Code"
+msgstr ""
+
+#: includes/AJAX/class-ajax-account.php:111
+msgid "Verification code sent successfully."
+msgstr ""
+
+#: admin/views/account.php:218
+msgid "Verify & Complete"
+msgstr ""
+
+#: admin/views/brand-kit.php:76
+msgid "Vibrant & Energetic"
+msgstr ""
+
+#: admin/views/brand-kit.php:217
+msgid "Visual Style Guidelines / Notes"
+msgstr ""
+
+#: admin/views/brand-kit.php:74
+msgid "Warm & Cozy"
+msgstr ""
+
+#. translators: %s: recipient email address
+#: admin/views/account.php:253
+msgid "We sent a verification code to %s."
+msgstr ""
+
+#: admin/views/account.php:213
+msgid "We sent a verification code to your email."
+msgstr ""
+
+#: admin/views/brand-kit.php:299
+msgid "WebP (Lossless Compress, Recommended)"
+msgstr ""
+
+#. translators: %s: Link to Settings page
+#: admin/views/dashboard.php:56
+msgid "Welcome! To get started, <a href=\"%s\">activate your license key</a>."
+msgstr ""
+
+#: admin/views/support.php:182
+msgid "What should I check if image generation fails?"
+msgstr ""
+
+#: includes/Admin/class-privacy-policy.php:28
+msgid "When an administrator requests analysis or image generation, Businora sends the information needed to fulfil that request—such as post title and content, prompts, selected image settings, provider choice, and, where applicable, encrypted provider-key data—to the Businora AI Image Engine. Depending on the selected provider, that service may send the request to OpenAI or Google Gemini. The site administrator is responsible for ensuring that content sent for generation is appropriate for those services."
+msgstr ""
+
+#: admin/views/support.php:170
+msgid "Where are generated images saved?"
+msgstr ""
+
+#: admin/views/brand-kit.php:85
+msgid "Wide Angle Shot"
+msgstr ""
+
+#: admin/views/account.php:427
+msgid "with your own API key"
+msgstr ""
+
+#: admin/views/history.php:144
+msgid "Yes, Delete"
+msgstr ""
+
+#: admin/views/support.php:152
+msgid "Yes. In Brand Kit, set \"Inline Images Per Post\" to \"0 Images (Featured Image Only)\". You can change this setting at any time before generating images."
+msgstr ""
+
+#: admin/views/account.php:396
+msgid "You are on the Pro Plan (200 images/mo with our high-speed managed server key)."
+msgstr ""
+
+#: admin/views/brand-kit.php:15
+#: admin/views/dashboard.php:15
+#: admin/views/history.php:15
+#: admin/views/settings.php:15
+msgid "You do not have permission to access this page."
+msgstr ""
+
+#: includes/Admin/class-admin.php:490
+msgid "You do not have permission to connect this site."
+msgstr ""
+
+#: includes/Admin/class-history.php:214
+msgid "You do not have permission to delete this history record."
+msgstr ""
+
+#: includes/AJAX/class-ajax-account.php:389
+msgid "You do not have permission to log out."
+msgstr ""
+
+#: includes/AJAX/class-ajax-settings.php:177
+msgid "You do not have permission to manage API keys."
+msgstr ""
+
+#: includes/AJAX/class-ajax-account.php:199
+#: includes/AJAX/class-ajax-account.php:266
+#: includes/AJAX/class-ajax-account.php:323
+#: includes/AJAX/class-ajax-account.php:71
+#: includes/AJAX/class-ajax-license.php:125
+#: includes/AJAX/class-ajax-license.php:54
+#: includes/AJAX/class-ajax-license.php:96
+#: includes/AJAX/class-ajax-settings.php:228
+#: includes/AJAX/class-ajax-settings.php:342
+#: includes/AJAX/class-ajax-settings.php:99
+#: includes/Admin/class-brand-kit.php:46
+msgid "You do not have permission to perform this action."
+msgstr ""
+
+#: includes/AJAX/class-ajax-account.php:130
+msgid "You do not have permission to register accounts."
+msgstr ""
+
+#: includes/AJAX/class-ajax-account.php:437
+msgid "You do not have permission to sync settings."
+msgstr ""
+
+#: includes/AJAX/class-ajax-generator.php:456
+msgid "You do not have permission to update this post."
+msgstr ""
+
+#: includes/AJAX/class-ajax-generator.php:120
+msgid "You do not have permission to use this post."
+msgstr ""
+
+#: includes/AJAX/class-ajax-account.php:535
+#: includes/AJAX/class-ajax-account.php:589
+#: includes/AJAX/class-ajax-account.php:652
+msgid "You do not have permission to view billing settings."
+msgstr ""
+
+#. translators: %d: Managed image-generation limit.
+#: includes/Admin/class-admin.php:450
+msgid "You have reached the limit of %d managed image generations for your Pro plan. Please try again next billing cycle."
+msgstr ""
+
+#: includes/Admin/class-admin.php:433
+msgid "You have used your 3 free trial images. Add your OpenAI or Google Gemini API key to continue generating unlimited images on the Free plan."
+msgstr ""
+
+#: admin/views/settings.php:277
+msgid "Your API key is encrypted before storage. Leave this field blank to keep the saved key."
+msgstr ""
+
+#: admin/views/account.php:399
+msgid "Your Free plan includes unlimited image generations using your own API key. Free-trial eligibility is verified securely by your Businora account."
+msgstr ""
+
+#: admin/views/settings.php:244
+msgid "Your own API key will be used with the selected provider."
+msgstr ""
+
+#: includes/Generator/class-inline-generator.php:42
+msgid "Your plugin license is inactive or expired. Please activate your license to generate images."
+msgstr ""
+
+#: admin/views/account.php:465
+msgid "Zero setup. No API keys needed."
+msgstr ""
+
